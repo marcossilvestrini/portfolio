@@ -27,7 +27,7 @@
     "@types/node": "^20.9.2",
     "@typescript-eslint/parser": "^8.67.0",
     "astro-eslint-parser": "^1.2.0",
-    "eslint": "^8.50.0",
+    "eslint": "^10.16.0",
     "eslint-config-prettier": "^9.0.0",
     "eslint-plugin-astro": "^1.2.0",
     "eslint-plugin-jsx-a11y": "^6.10.2",
